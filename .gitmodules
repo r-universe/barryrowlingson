@@ -25,7 +25,8 @@
 	url = https://gitlab.com/b-rowlingson/openww
 [submodule "saywhere"]
 	path = saywhere
-	url = https://codeberg.org/browlingson/saywhere-r/saywhere
+	url = https://codeberg.org/browlingson/saywhere-r
+	subdir = saywhere
 [submodule "sidclosepairs"]
 	path = sidclosepairs
 	url = https://gitlab.com/b-rowlingson/sidclosepairs
